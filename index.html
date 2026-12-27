@@ -130,7 +130,7 @@ section.active{display:block}
       <div class="drop" id="drop">
         <div class="big" aria-hidden="true">&#128230;</div>
         <h2>Add to the folder</h2>
-        <p>Drag files here or choose them. Up to 20 MB each.</p>
+        <p>Drag files here or choose them. Up to 30 MB each.</p>
         <input id="nm" type="text" maxlength="80" placeholder="File name (optional)" aria-label="File name (optional)">
         <input id="picker" type="file" multiple hidden>
         <button id="pick">Choose files</button>
@@ -143,7 +143,7 @@ section.active{display:block}
 
 <script>
 const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyBhEhO9lF0ceNmAyWQLcwDUll7bOp7ea6ZA4sLiOYaYOk3DL8YJWSSc0oIZkh3ND20TQ/exec";
-const MAX_MB = 20;
+const MAX_MB = 30;
 const $ = (s) => document.querySelector(s);
 
 function note(el, text){ el.innerHTML = ""; const p = document.createElement("p"); p.className = "note"; p.textContent = text; el.appendChild(p); }
